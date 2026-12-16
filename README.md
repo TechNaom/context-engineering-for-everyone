@@ -9,8 +9,8 @@ assembly, context engineering for agentic and multi-step systems, and
 context evaluation — closing with a capstone that designs a complete
 context engineering system.
 
-🔗 **Repo:** <https://github.com/TechNaom/context-engineering-for-everyone>
-🔗 **Live UI:** <https://technaom.github.io/context-engineering-for-everyone/>
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/link.svg" width="16" height="16" align="center" alt=""> **Repo:** <https://github.com/TechNaom/context-engineering-for-everyone>
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/link.svg" width="16" height="16" align="center" alt=""> **Live UI:** <https://technaom.github.io/context-engineering-for-everyone/>
 *(GitHub Pages not yet enabled)*
 
 This course follows the same philosophy as the rest of the TechNaom
