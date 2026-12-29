@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-04-long-term-and-persistent-memory-systems/lesson.html",
+ "after": {
+  "approaches-compared": [
+   {
+    "pick": {
+     "q": "A shop knew you a year ago. You moved house. Where do they send the parcel?",
+     "options": [
+      "To the new house",
+      "To the old one, if nobody changes it"
+     ],
+     "right": 1,
+     "yes": "Yes. Old notes need a date.",
+     "no": "Did you tell them?"
+    }
+   }
+  ],
+  "the-recipe": [
+   {
+    "flow": {
+     "title": "A notebook for the next time",
+     "stops": [
+      {
+       "art": "mail",
+       "name": "What you say",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "Worth keeping?",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "The notebook",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "clock",
+       "name": "Still true?",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "The next talk",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "I live in Pune now",
+       "say": "You say in a talk: I live in Pune now."
+      },
+      {
+       "at": 1,
+       "card": "I live in Pune now",
+       "say": "Will that be important next time? Yes."
+      },
+      {
+       "at": 2,
+       "card": "Pune, 3 May",
+       "say": "So one line, with the date. The old town is crossed out."
+      },
+      {
+       "at": 3,
+       "card": "Pune, 3 May",
+       "say": "Weeks later: is it still true? The line is still quite new."
+      },
+      {
+       "at": 4,
+       "card": "Pune",
+       "say": "Only this one line comes on the table, not the whole notebook."
+      }
+     ]
+    }
+   }
+  ],
+  "worked-math": [
+   {
+    "pick": {
+     "q": "In the notebook stands: \"Lives in Delhi.\" Today they say: \"I live in Pune.\" What do you do?",
+     "options": [
+      "Write both",
+      "Change the old line"
+     ],
+     "right": 1,
+     "yes": "Yes. Otherwise there are two truths later.",
+     "no": "And which one is right next month?"
+    }
+   }
+  ]
+ }
+}

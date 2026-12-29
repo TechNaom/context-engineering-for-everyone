@@ -210,6 +210,9 @@
 
   <section id="the-recipe" class="subtopic">
     <h2>The Context Isolation Recipe</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "What the second one may see, and what not", "stops": [{"art": "book", "name": "The facts", "col": 0, "lane": 0}, {"art": "cloud", "name": "The first opinion", "col": 0, "lane": 1}, {"art": "lock", "name": "The gate", "col": 1, "lane": 0}, {"art": "robot", "name": "The second look", "col": 2, "lane": 0}, {"art": "page", "name": "Its own opinion", "col": 3, "lane": 0}], "links": [[0, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "Age, income, letter", "say": "The second one gets all the facts."}, {"at": null, "card": "", "say": "But not what the first one thinks.", "lit": [1]}, {"at": 2, "card": "Age, income, letter", "say": "The gate checks: nothing too much, and nothing missing."}, {"at": 3, "card": "Age, income, letter", "say": "Now it looks for itself."}, {"at": 4, "card": "I see it differently", "say": "It comes to another opinion. That is exactly why we asked."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <p>
       Six steps, run whenever a design decision says a step or sub-agent
       should <em>not</em> receive some specific piece of context another
@@ -327,6 +330,9 @@ All assertions passed.</code></pre>
 
   <section id="approaches-compared" class="subtopic">
     <h2>Three Approaches, Compared</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "A second doctor should look at you. The first one says before: \"I am sure it is the knee.\" Is that clever?", "options": ["Yes, it helps", "No, now they see only the knee"], "right": 1, "yes": "Yes. A fresh look needs an empty table.", "no": "Would they still look at the hip?"}</script></div>
+<!-- /moving pictures -->
     <div style="overflow-x:auto;">
     <table>
       <thead>
@@ -516,6 +522,9 @@ All assertions passed -- only Approach C fits budget, avoids anchoring risk, AND
 
   <section id="step6-probes" class="subtopic">
     <h2>Step 6 in Practice: The Two Probes, Run Against Three Approaches</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You take away the opinion, and by mistake also the address. Good?", "options": ["Yes, less is better", "No, now something is missing"], "right": 1, "yes": "Yes. Test both: nothing too much, nothing too little.", "no": "Can they still do their work?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Isolation correctly removing an opinion (captures 1-2 above) is
       only half the story this chapter argues for. The other half is
@@ -861,6 +870,17 @@ probe but FAILS the starvation probe; only Approach C passes both.</code></pre>
     instead. This chapter closes Module 5 in full; Module 6 (Evaluation
     and Capstone) opens with Chapter 12 next.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2310.13548">Towards Understanding Sycophancy in Language Models</a> <span>Sharma and others, 2023</span><br>Models like to agree with an opinion.</li>
+    <li><a href="https://arxiv.org/abs/2308.08155">AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation</a> <span>Wu and others, 2023</span><br>Agents with separate tasks.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../chapter-10-multi-agent-context/lesson.html">&larr; Chapter 10</a>

@@ -273,6 +273,9 @@
 
   <section id="the-recipe" class="subtopic">
     <h2>The Context Ordering Recipe</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Where does the important thing go?", "stops": [{"art": "box", "name": "6 pieces", "col": 0, "lane": 0}, {"art": "star", "name": "Which one matters?", "col": 1, "lane": 0}, {"art": "map", "name": "To the front", "col": 2, "lane": 0}, {"art": "page", "name": "The rest between", "col": 3, "lane": 0}, {"art": "person", "name": "The question last", "col": 4, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "6 pieces", "say": "Six pieces should go on the table."}, {"at": 1, "card": "The allergy!", "say": "Which one would be bad to miss? The allergy."}, {"at": 2, "card": "The allergy!", "say": "So it goes to the front."}, {"at": 3, "card": "+ 5 others", "say": "The others come after it."}, {"at": 4, "card": "+ the question", "say": "And the question comes at the end. Nothing important hides in the middle."}]}</script></figure>
+<!-- /moving pictures -->
     <p>
       Five steps, run after Chapters 1-5's own gates have already
       selected and fidelity-checked what belongs in the window, deciding
@@ -354,6 +357,9 @@
 
   <section id="approaches-compared" class="subtopic">
     <h2>Three Approaches, Compared</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You read a long list aloud. What do people remember best?", "options": ["The middle", "The beginning and the end"], "right": 1, "yes": "Yes. With many AIs it is similar. So the important thing goes to the edge.", "no": "Try it with ten words!"}</script></div>
+<!-- /moving pictures -->
     <div style="overflow-x:auto;">
     <table>
       <thead>
@@ -390,6 +396,9 @@
 
   <section id="worked-math" class="subtopic">
     <h2>Worked Math: Marchside's Buried Allergy Note</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The allergy is on the table, somewhere on page 7. Is that enough?", "options": ["Yes, it is there", "No, it should stand at the front"], "right": 1, "yes": "Yes. To be there and to be seen are two things.", "no": "Who looks at page 7?"}</script></div>
+<!-- /moving pictures -->
     <p>
       VitalsLine's assembled pre-op window for this patient totals 2,900
       tokens: 400 tokens of pinned safety facts, 350 tokens of recalled
@@ -908,6 +917,17 @@ edits out, but it doesn't change that the core fact was retrieved).</code></pre>
     (context ordering) together — see
     <a href="project/index.html">the Module 3 project</a>.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2307.03172">Lost in the Middle: How Language Models Use Long Contexts</a> <span>Liu and others, 2023</span><br>The study that gave this effect its name.</li>
+    <li><a href="https://arxiv.org/abs/2404.06654">RULER: how much context can a model really use?</a> <span>Hsieh and others, 2024</span><br>A newer and harder test.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../chapter-05-context-compression-and-summarization/lesson.html">&larr; Chapter 5</a>

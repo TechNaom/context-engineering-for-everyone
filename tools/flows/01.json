@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-01-the-context-budget/lesson.html",
+ "after": {
+  "mental-model": [
+   {
+    "pick": {
+     "q": "Your suitcase is small. What do you pack?",
+     "options": [
+      "Everything, to be safe",
+      "What you really need"
+     ],
+     "right": 1,
+     "yes": "Yes. The AI's table is such a suitcase. Every word takes up room.",
+     "no": "Does it still close?"
+    }
+   }
+  ],
+  "the-ledger": [
+   {
+    "flow": {
+     "title": "What lies on the AI's table",
+     "stops": [
+      {
+       "art": "page",
+       "name": "The rules",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "Your papers",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "mail",
+       "name": "The talk so far",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "person",
+       "name": "The new question",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "cup",
+       "name": "Room for the answer",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "200 words",
+       "say": "At the front lie the rules. Always the same."
+      },
+      {
+       "at": 1,
+       "card": "+ 800",
+       "say": "Then the papers that fit the question."
+      },
+      {
+       "at": 2,
+       "card": "+ 600",
+       "say": "Then what you already talked about."
+      },
+      {
+       "at": 3,
+       "card": "+ 50",
+       "say": "And your new question."
+      },
+      {
+       "at": 4,
+       "card": "Still 400 free",
+       "say": "Don't forget: the answer needs room as well! All of it has to fit on one table."
+      }
+     ]
+    }
+   }
+  ],
+  "live-demo": [
+   {
+    "pick": {
+     "q": "A room with one lamp, and a room with a hundred. Where do you find the red one faster?",
+     "options": [
+      "With one lamp",
+      "With a hundred"
+     ],
+     "right": 0,
+     "yes": "Yes. The same fact is easier to see on an empty table.",
+     "no": "Would you see it among a hundred?"
+    }
+   }
+  ]
+ }
+}

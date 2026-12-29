@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-10-multi-agent-context/lesson.html",
+ "after": {
+  "approaches-compared": [
+   {
+    "pick": {
+     "q": "You give a colleague a job. Do you read them all your mails of the year?",
+     "options": [
+      "Yes",
+      "No, I tell them what they need"
+     ],
+     "right": 1,
+     "yes": "Yes. Agents too get a short note, not everything.",
+     "no": "When do they begin to work?"
+    }
+   }
+  ],
+  "the-recipe": [
+   {
+    "flow": {
+     "title": "From hand to hand, with a small note",
+     "stops": [
+      {
+       "art": "robot",
+       "name": "Agent 1",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "A note",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "Agent 2",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "A note",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "Agent 3",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "60 pages",
+       "say": "The first one reads sixty pages: may this school get money?"
+      },
+      {
+       "at": 1,
+       "card": "Yes, because of 2 things",
+       "say": "It passes on only a small note, not the sixty pages."
+      },
+      {
+       "at": 2,
+       "card": "Yes, because of 2 things",
+       "say": "The second one works out how much."
+      },
+      {
+       "at": 3,
+       "card": "Yes, 40,000",
+       "say": "A small note again."
+      },
+      {
+       "at": 4,
+       "card": "Yes, 40,000",
+       "say": "The third one writes the letter. Every table stayed nearly empty."
+      }
+     ]
+    }
+   }
+  ],
+  "worked-math": [
+   {
+    "pick": {
+     "q": "Four agents, and each reads everything from all the others. What grows?",
+     "options": [
+      "The bill",
+      "The quality"
+     ],
+     "right": 0,
+     "yes": "Yes. Everybody reads everything, again and again, and pays each time.",
+     "no": "Does more reading help here?"
+    }
+   }
+  ]
+ }
+}

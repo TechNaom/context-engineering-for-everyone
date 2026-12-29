@@ -200,6 +200,9 @@
 
   <section id="the-recipe" class="subtopic">
     <h2>The Tool Context Recipe</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Tools take up room too", "stops": [{"art": "box", "name": "40 tools", "col": 0, "lane": 0}, {"art": "star", "name": "Only the 3 you need", "col": 1, "lane": 0}, {"art": "gear", "name": "Do it", "col": 2, "lane": 0}, {"art": "page", "name": "A long answer", "col": 3, "lane": 0}, {"art": "yes", "name": "Only 2 lines of it", "col": 4, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "40 tools", "say": "The program has forty tools. Only their texts would fill the table."}, {"at": 1, "card": "3 tools", "say": "For this job you need three."}, {"at": 2, "card": "Where is truck 7?", "say": "The AI uses one."}, {"at": 3, "card": "200 lines", "say": "The tool sends back 200 lines."}, {"at": 4, "card": "Street + time", "say": "Only two of them matter. The rest does not go on the table."}]}</script></figure>
+<!-- /moving pictures -->
     <p>
       Six steps, run on a tool call's own definitions and results before
       anything is handed to Chapter 7's own Source Assembly Recipe:
@@ -364,6 +367,9 @@ All assertions passed.</code></pre>
 
   <section id="approaches-compared" class="subtopic">
     <h2>Three Approaches, Compared</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You want to hang a picture. Do you carry the whole workshop into the room?", "options": ["Yes", "Only hammer and nail"], "right": 1, "yes": "Yes. The AI too gets only the tools for this job.", "no": "Where do you still stand?"}</script></div>
+<!-- /moving pictures -->
     <div style="overflow-x:auto;">
     <table>
       <thead>
@@ -400,6 +406,9 @@ All assertions passed.</code></pre>
 
   <section id="worked-math" class="subtopic">
     <h2>Worked Math: DispatchLine's Tool Budget</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "A tool sends 200 lines. You need two. When do you cut?", "options": ["Before it goes on the table", "After the AI has read it"], "right": 0, "yes": "Yes. What once lies there takes up room in every round.", "no": "Then it already took up the room."}</script></div>
+<!-- /moving pictures -->
     <p>
       Per Chapter 2's own recipe, "Dispatch Safety Check" has a 900-token
       total budget, with 260 tokens reserved for tool output and a
@@ -926,6 +935,17 @@ All assertions passed.</code></pre>
     into the Ch. 13 capstone's own system design instead. See this
     chapter's quality audit for the full reasoning.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2305.15334">Gorilla: Large Language Model Connected with Massive APIs</a> <span>Patil and others, 2023</span><br>Choosing from very many tools.</li>
+    <li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview">Tool use</a> <span>Claude documentation</span><br>How a tool should be described.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../chapter-08-retrieval-integration/lesson.html">&larr; Chapter 8</a>

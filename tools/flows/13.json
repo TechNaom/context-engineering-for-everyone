@@ -1,0 +1,148 @@
+{
+ "page": "chapters/chapter-13-capstone-designing-a-context-engineering-system/lesson.html",
+ "after": {
+  "composing": [
+   {
+    "pick": {
+     "q": "Every cook in the kitchen is good. Is the meal good too?",
+     "options": [
+      "Yes, always",
+      "Only if they work in the right order"
+     ],
+     "right": 1,
+     "yes": "Yes. That is what this last project is about.",
+     "no": "And if the dessert comes first?"
+    }
+   }
+  ],
+  "the-stack": [
+   {
+    "flow": {
+     "title": "The whole way, in one picture",
+     "stops": [
+      {
+       "art": "star",
+       "name": "Share the table",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "Notebook",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "map",
+       "name": "Search",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "Tools",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "Make it short",
+       "col": 3,
+       "lane": 1
+      },
+      {
+       "art": "lock",
+       "name": "Who counts more?",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "chip",
+       "name": "Check, then send",
+       "col": 1,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "A question",
+       "say": "A question comes. First: how is the table shared?"
+      },
+      {
+       "at": 1,
+       "card": "+ 1 line",
+       "say": "From the notebook comes one line."
+      },
+      {
+       "at": 2,
+       "card": "+ 2 pieces",
+       "say": "From the search two pieces."
+      },
+      {
+       "at": 3,
+       "card": "+ 2 lines",
+       "say": "From a tool two lines."
+      },
+      {
+       "at": 4,
+       "card": "The talk: 5 lines",
+       "say": "The long talk gets short."
+      },
+      {
+       "at": 5,
+       "card": "In good order",
+       "say": "Put it in order: who counts more, what goes to the front?"
+      },
+      {
+       "at": 6,
+       "card": "Checked",
+       "say": "Look once more. And only then the AI gets it."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "worked-pipeline": [
+   {
+    "pick": {
+     "q": "At the end the answer is wrong. Where do you look?",
+     "options": [
+      "Only at the last step",
+      "At each step, from the first on"
+     ],
+     "right": 1,
+     "yes": "Yes. A mistake early on goes all the way through.",
+     "no": "And if the mistake came in at the start?"
+    }
+   }
+  ]
+ }
+}

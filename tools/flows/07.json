@@ -1,0 +1,133 @@
+{
+ "page": "chapters/chapter-07-multi-source-context-assembly/lesson.html",
+ "after": {
+  "approaches-compared": [
+   {
+    "pick": {
+     "q": "The rule book says: closed on Sunday. An old mail says: open. Whom do you believe?",
+     "options": [
+      "The mail",
+      "The rule book"
+     ],
+     "right": 1,
+     "yes": "Yes. Decide before who counts more.",
+     "no": "Who decides about the opening hours?"
+    }
+   }
+  ],
+  "the-recipe": [
+   {
+    "flow": {
+     "title": "Many voices, one order",
+     "stops": [
+      {
+       "art": "lock",
+       "name": "The rules",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "A paper",
+       "col": 0,
+       "lane": 1
+      },
+      {
+       "art": "chip",
+       "name": "A tool",
+       "col": 0,
+       "lane": 2
+      },
+      {
+       "art": "star",
+       "name": "Who counts more?",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "Do they fight?",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "To the AI",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "steps": [
+      {
+       "at": null,
+       "card": "",
+       "say": "Three voices want to speak: the rules, a paper, and a tool.",
+       "lit": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "at": 1,
+       "card": "\"Open on Sunday\"",
+       "say": "The paper says: open on Sunday."
+      },
+      {
+       "at": 3,
+       "card": "\"Open on Sunday\"",
+       "say": "The rules count more than a paper."
+      },
+      {
+       "at": 4,
+       "card": "Open or closed?",
+       "say": "Do two say different things? Yes! So we write it down clearly."
+      },
+      {
+       "at": 5,
+       "card": "\"Closed. Paper is old\"",
+       "say": "The AI gets a clear picture, and doesn't have to guess."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "live-contrast": [
+   {
+    "pick": {
+     "q": "Two papers fight, and you don't tell the AI who counts more. What does it do?",
+     "options": [
+      "It always takes the right one",
+      "It picks one, and you don't know which"
+     ],
+     "right": 1,
+     "yes": "Yes. So say it clearly.",
+     "no": "How should it know which one is right?"
+    }
+   }
+  ]
+ }
+}

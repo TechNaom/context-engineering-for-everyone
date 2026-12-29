@@ -183,6 +183,9 @@
 
   <section id="the-recipe" class="subtopic">
     <h2>The Compression Fidelity Recipe</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Make it short, and lose nothing important", "stops": [{"art": "page", "name": "18 messages", "col": 0, "lane": 0}, {"art": "star", "name": "What must stay?", "col": 1, "lane": 0}, {"art": "gear", "name": "Shorten", "col": 2, "lane": 0}, {"art": "question", "name": "Is it all there?", "col": 3, "lane": 0}, {"art": "yes", "name": "Use it", "col": 4, "lane": 0}, {"art": "no", "name": "Once more", "col": 2, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [3, 5], [5, 2]], "steps": [{"at": 0, "card": "18 messages", "say": "18 messages about a broken light."}, {"at": 1, "card": "4 facts", "say": "Before you shorten: write down which four facts must stay."}, {"at": 2, "card": "3 lines", "say": "Then make it short."}, {"at": 3, "card": "3 of 4", "say": "Are all four there? One is missing: the pump!"}, {"at": 5, "card": "+ the pump", "say": "So once more."}, {"at": 2, "card": "4 lines", "say": "A new short text."}, {"at": 3, "card": "4 of 4", "say": "All there."}, {"at": 4, "card": "4 lines", "say": "Now it can take the place of the long talk."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <p>
       Anthropic's own guidance on compacting long agent conversations
       states the discipline this chapter's recipe formalizes: an agent
@@ -355,6 +358,9 @@ Step 6 -- validation:
 
   <section id="approaches-compared" class="subtopic">
     <h2>Three Approaches, Compared</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "\"The light goes out only when the pump starts.\" Somebody shortens it: \"The light goes out.\" What got lost?", "options": ["Nothing", "The most important part"], "right": 1, "yes": "Yes. A short text can be true and still useless.", "no": "When does it go out?"}</script></div>
+<!-- /moving pictures -->
     <p>
       As with every prior chapter's own three-way comparison, most
       real compression needs resolve into one of three approaches:
@@ -395,6 +401,9 @@ Step 6 -- validation:
 
   <section id="worked-math" class="subtopic">
     <h2>Worked Math: GridLine's Dropped Correlation</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Which one do you keep when you shorten: a number of a fault, or \"thank you\"?", "options": ["\"Thank you\"", "The number"], "right": 1, "yes": "Yes. Nobody can guess the number later.", "no": "It is kind. But does it repair the light?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Run the actual numbers for the hook's eighteen-turn troubleshooting
       segment, once Chapter 3's own trigger has already fired and
@@ -861,6 +870,17 @@ interference from the furnace."</code></pre>
     <a href="interview-questions.html">Chapter 5 interview questions</a>,
     covering beginner through architect level.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2310.05736">LLMLingua: shortening a prompt</a> <span>Jiang and others, 2023</span><br>How far you can shorten a text.</li>
+    <li><a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents">Effective context engineering for AI agents</a> <span>Anthropic</span><br>What must stay when you shorten.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../chapter-04-long-term-and-persistent-memory-systems/lesson.html">&larr; Chapter 4</a>

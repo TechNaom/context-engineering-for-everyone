@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-09-tool-use-context/lesson.html",
+ "after": {
+  "approaches-compared": [
+   {
+    "pick": {
+     "q": "You want to hang a picture. Do you carry the whole workshop into the room?",
+     "options": [
+      "Yes",
+      "Only hammer and nail"
+     ],
+     "right": 1,
+     "yes": "Yes. The AI too gets only the tools for this job.",
+     "no": "Where do you still stand?"
+    }
+   }
+  ],
+  "the-recipe": [
+   {
+    "flow": {
+     "title": "Tools take up room too",
+     "stops": [
+      {
+       "art": "box",
+       "name": "40 tools",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "Only the 3 you need",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "Do it",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "A long answer",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "Only 2 lines of it",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "40 tools",
+       "say": "The program has forty tools. Only their texts would fill the table."
+      },
+      {
+       "at": 1,
+       "card": "3 tools",
+       "say": "For this job you need three."
+      },
+      {
+       "at": 2,
+       "card": "Where is truck 7?",
+       "say": "The AI uses one."
+      },
+      {
+       "at": 3,
+       "card": "200 lines",
+       "say": "The tool sends back 200 lines."
+      },
+      {
+       "at": 4,
+       "card": "Street + time",
+       "say": "Only two of them matter. The rest does not go on the table."
+      }
+     ]
+    }
+   }
+  ],
+  "worked-math": [
+   {
+    "pick": {
+     "q": "A tool sends 200 lines. You need two. When do you cut?",
+     "options": [
+      "Before it goes on the table",
+      "After the AI has read it"
+     ],
+     "right": 0,
+     "yes": "Yes. What once lies there takes up room in every round.",
+     "no": "Then it already took up the room."
+    }
+   }
+  ]
+ }
+}

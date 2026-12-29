@@ -203,6 +203,9 @@
 
   <section id="the-recipe" class="subtopic">
     <h2>The Context Evaluation Recipe</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Three questions before you send it", "stops": [{"art": "box", "name": "The full table", "col": 0, "lane": 0}, {"art": "question", "name": "Is all there?", "col": 1, "lane": 0}, {"art": "clock", "name": "Is it still true?", "col": 2, "lane": 0}, {"art": "no", "name": "Do two things fight?", "col": 3, "lane": 0}, {"art": "robot", "name": "To the AI", "col": 4, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "12 pieces", "say": "Twelve pieces lie on the table."}, {"at": 1, "card": "12 pieces", "say": "Is all there that you need for the answer? One is missing, fetch it."}, {"at": 2, "card": "13 pieces", "say": "Is it still true? One is from last year. Out with it."}, {"at": 3, "card": "12 pieces", "say": "Does one say the opposite of another one?"}, {"at": 4, "card": "12 good pieces", "say": "Three times good. Now it can go."}]}</script></figure>
+<!-- /moving pictures -->
     <p>
       Six steps, run against a context bundle Chapters 1-11's own
       recipes have already assembled, before it is sent to the model:
@@ -336,6 +339,9 @@ Gate correctly blocks this bundle from being sent to the model as-is.</code></pr
 
   <section id="approaches-compared" class="subtopic">
     <h2>Three Approaches, Compared</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You cook for guests. When do you taste?", "options": ["When they have eaten", "Before you serve"], "right": 1, "yes": "Yes. Look at the table too, before the AI gets it.", "no": "And if there is salt instead of sugar?"}</script></div>
+<!-- /moving pictures -->
     <div style="overflow-x:auto;">
     <table>
       <thead>
@@ -519,6 +525,9 @@ and promoted the critical fact out of the middle bucket, all three independently
 
   <section id="llm-checker" class="subtopic">
     <h2>Automating Completeness with an LLM Checker</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "May an AI check if everything is on the table?", "options": ["Yes, but look at some of it yourself", "Yes, and never look again"], "right": 0, "yes": "Yes. The checker can be wrong too.", "no": "And who checks the checker?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Step 2's own default is a literal, deterministic presence check —
       the same discipline Chapter 11's own contamination and starvation
@@ -815,6 +824,17 @@ and promoted the critical fact out of the middle bucket, all three independently
     capstone rubric, the second half of Module 6's assessment, ships
     with that chapter.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2309.15217">Ragas: Automated Evaluation of Retrieval Augmented Generation</a> <span>Es and others, 2023</span><br>Measures for what lies on the table.</li>
+    <li><a href="https://arxiv.org/abs/2005.04118">Beyond Accuracy: Behavioral Testing of NLP Models with CheckList</a> <span>Ribeiro and others, 2020</span><br>One test for each ability.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../chapter-11-context-isolation-and-scoping/lesson.html">&larr; Chapter 11</a>

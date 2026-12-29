@@ -185,6 +185,9 @@
 
   <section id="mental-model" class="subtopic">
     <h2>The Core Mental Model: The Context Budget</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Your suitcase is small. What do you pack?", "options": ["Everything, to be safe", "What you really need"], "right": 1, "yes": "Yes. The AI's table is such a suitcase. Every word takes up room.", "no": "Does it still close?"}</script></div>
+<!-- /moving pictures -->
     <div class="what-is">
       <span class="label">The one sentence to carry through all 13 chapters</span>
       A context window is a fixed, finite, costed resource — every
@@ -313,6 +316,9 @@ Max full turns under the real number:  33</code></pre>
 
   <section id="the-ledger" class="subtopic">
     <h2>The Context Budget Ledger, as a Working Framework</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "What lies on the AI's table", "stops": [{"art": "page", "name": "The rules", "col": 0, "lane": 0}, {"art": "book", "name": "Your papers", "col": 1, "lane": 0}, {"art": "mail", "name": "The talk so far", "col": 2, "lane": 0}, {"art": "person", "name": "The new question", "col": 3, "lane": 0}, {"art": "cup", "name": "Room for the answer", "col": 4, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "200 words", "say": "At the front lie the rules. Always the same."}, {"at": 1, "card": "+ 800", "say": "Then the papers that fit the question."}, {"at": 2, "card": "+ 600", "say": "Then what you already talked about."}, {"at": 3, "card": "+ 50", "say": "And your new question."}, {"at": 4, "card": "Still 400 free", "say": "Don't forget: the answer needs room as well! All of it has to fit on one table."}]}</script></figure>
+<!-- /moving pictures -->
     <p>
       The mental model above is the "why." The ledger below is the
       "what, specifically, has to earn a place." Five line items, all
@@ -511,6 +517,9 @@ context = system_prompt + format_pinned(account_facts) + transcript</code></pre>
 
   <section id="live-demo" class="subtopic">
     <h2>Live Demo: The Same Fact, Two Different Assemblies</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "A room with one lamp, and a room with a hundred. Where do you find the red one faster?", "options": ["With one lamp", "With a hundred"], "right": 0, "yes": "Yes. The same fact is easier to see on an empty table.", "no": "Would you see it among a hundred?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Everything above is the mental model. This section runs it against
       an actual model, live, this session — <code>llama3.2:latest</code>
@@ -916,6 +925,17 @@ print(resp.choices[0].message.content)</code></pre>
     <a href="interview-questions.html">Chapter 1 interview questions</a>,
     covering beginner through architect level.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents">Effective context engineering for AI agents</a> <span>Anthropic</span><br>The basic idea of the whole course.</li>
+    <li><a href="https://arxiv.org/abs/2302.00093">LLMs Can Be Easily Distracted by Irrelevant Context</a> <span>Shi and others, 2023</span><br>Extra text can make the answer worse.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

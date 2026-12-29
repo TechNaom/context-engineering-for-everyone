@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-02-designing-context-window-budgets/lesson.html",
+ "after": {
+  "request-profiles": [
+   {
+    "pick": {
+     "q": "A day trip and three weeks in the mountains. The same suitcase?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "right": 1,
+     "yes": "Yes. Each kind of question gets its own plan too.",
+     "no": "Tent and boots for one afternoon?"
+    }
+   }
+  ],
+  "the-recipe": [
+   {
+    "flow": {
+     "title": "Share the table before you fill it",
+     "stops": [
+      {
+       "art": "star",
+       "name": "How big is it?",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "cup",
+       "name": "Room for the answer",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "lock",
+       "name": "The fixed things",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "Share the rest",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "Count again",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "4,000 pieces",
+       "say": "How much fits on the table? 4,000 pieces."
+      },
+      {
+       "at": 1,
+       "card": "- 800",
+       "say": "First keep room free for the answer."
+      },
+      {
+       "at": 2,
+       "card": "- 500",
+       "say": "Then the rules, they have to be there."
+      },
+      {
+       "at": 3,
+       "card": "2,700 left",
+       "say": "Share out what is left: papers, talk, question."
+      },
+      {
+       "at": 4,
+       "card": "2,650: it fits",
+       "say": "And count before you send it. Don't guess."
+      }
+     ]
+    }
+   }
+  ],
+  "worked-math": [
+   {
+    "pick": {
+     "q": "The table is full to the edge. The AI starts to answer. What happens?",
+     "options": [
+      "It stops in the middle",
+      "Nothing"
+     ],
+     "right": 0,
+     "yes": "Yes. So keep room for the answer first.",
+     "no": "Where should the answer go?"
+    }
+   }
+  ]
+ }
+}

@@ -167,6 +167,9 @@
 
   <section id="the-recipe" class="subtopic">
     <h2>The Retrieval Integration Recipe</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "From the search to the table", "stops": [{"art": "book", "name": "What was found", "col": 0, "lane": 0}, {"art": "question", "name": "Good enough?", "col": 1, "lane": 0}, {"art": "gear", "name": "Join the neighbours", "col": 2, "lane": 0}, {"art": "chip", "name": "Does it fit?", "col": 3, "lane": 0}, {"art": "page", "name": "On the table", "col": 4, "lane": 0}, {"art": "no", "name": "Say: found nothing", "col": 1, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [1, 5]], "steps": [{"at": 0, "card": "5 pieces", "say": "The search brings five pieces."}, {"at": null, "card": "", "say": "If none of them is good, we say so honestly.", "lit": [1, 5]}, {"at": 1, "card": "2 pieces", "say": "Two are good enough. The others go."}, {"at": 2, "card": "2 pieces + the \"but\"", "say": "One ends in the middle: \"You may cancel, but ...\" So fetch the next piece too!"}, {"at": 3, "card": "420 of 500", "say": "Does it fit in its place? Yes."}, {"at": 4, "card": "2 whole pieces", "say": "Now it goes on the table, together with the \"but\"."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <p>
       Six steps, run on a retriever's raw ranked output before it is
       handed to Chapter 7's own Source Assembly Recipe as a single
@@ -351,6 +354,9 @@ All assertions passed.</code></pre>
 
   <section id="approaches-compared" class="subtopic">
     <h2>Three Approaches, Compared</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The search always brings five pages. Today only one fits. What do you do with the other four?", "options": ["Take them, they are here now", "Leave them out"], "right": 1, "yes": "Yes. More paper does not make the answer better.", "no": "Do they help?"}</script></div>
+<!-- /moving pictures -->
     <div style="overflow-x:auto;">
     <table>
       <thead>
@@ -624,6 +630,9 @@ assumption.</code></pre>
 
   <section id="step5-ledger" class="subtopic">
     <h2>Step 5 in Practice: An Empty Result, and the Ledger Interplay</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The search found nothing that fits. What is the best thing to put on the table?", "options": ["The least bad page", "The sentence: nothing found"], "right": 1, "yes": "Yes. Then the AI can say so honestly.", "no": "And if the page is about something else?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Two things the recipe leaves implicit until they're run as real
       code rather than just described: what Step 5 actually returns when
@@ -1002,6 +1011,17 @@ request type.</code></pre>
     Retrieval Integration Recipe together — see
     <a href="project/index.html">the Module 4 project</a>.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://www.anthropic.com/news/contextual-retrieval">Introducing Contextual Retrieval</a> <span>Anthropic, 2024</span><br>Pieces that know where they come from.</li>
+    <li><a href="https://arxiv.org/abs/2302.00093">LLMs Can Be Easily Distracted by Irrelevant Context</a> <span>Shi and others, 2023</span><br>Why pieces that don't fit do harm.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../chapter-07-multi-source-context-assembly/lesson.html">&larr; Chapter 7</a>

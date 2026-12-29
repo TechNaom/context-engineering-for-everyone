@@ -178,6 +178,9 @@
 
   <section id="the-recipe" class="subtopic">
     <h2>The Source Assembly Recipe</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Many voices, one order", "stops": [{"art": "lock", "name": "The rules", "col": 0, "lane": 0}, {"art": "book", "name": "A paper", "col": 0, "lane": 1}, {"art": "chip", "name": "A tool", "col": 0, "lane": 2}, {"art": "star", "name": "Who counts more?", "col": 1, "lane": 0}, {"art": "question", "name": "Do they fight?", "col": 2, "lane": 0}, {"art": "robot", "name": "To the AI", "col": 3, "lane": 0}], "links": [[0, 3], [1, 3], [2, 3], [3, 4], [4, 5]], "steps": [{"at": null, "card": "", "say": "Three voices want to speak: the rules, a paper, and a tool.", "lit": [0, 1, 2]}, {"at": 1, "card": "\"Open on Sunday\"", "say": "The paper says: open on Sunday."}, {"at": 3, "card": "\"Open on Sunday\"", "say": "The rules count more than a paper."}, {"at": 4, "card": "Open or closed?", "say": "Do two say different things? Yes! So we write it down clearly."}, {"at": 5, "card": "\"Closed. Paper is old\"", "say": "The AI gets a clear picture, and doesn't have to guess."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <p>
       Six steps, run once every candidate source for a request has already
       been produced (by retrieval, a tool call, conversation state, or
@@ -328,6 +331,9 @@ All assertions passed.</code></pre>
 
   <section id="approaches-compared" class="subtopic">
     <h2>Three Approaches, Compared</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The rule book says: closed on Sunday. An old mail says: open. Whom do you believe?", "options": ["The mail", "The rule book"], "right": 1, "yes": "Yes. Decide before who counts more.", "no": "Who decides about the opening hours?"}</script></div>
+<!-- /moving pictures -->
     <div style="overflow-x:auto;">
     <table>
       <thead>
@@ -531,6 +537,9 @@ All assertions passed.</code></pre>
 
   <section id="live-contrast" class="subtopic">
     <h2>Live Contrast: With and Without an Explicit Authority Instruction</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Two papers fight, and you don't tell the AI who counts more. What does it do?", "options": ["It always takes the right one", "It picks one, and you don't know which"], "right": 1, "yes": "Yes. So say it clearly.", "no": "How should it know which one is right?"}</script></div>
+<!-- /moving pictures -->
     <p>
       The capture above was re-run fresh this session (a second,
       independent confirmation of the same effect), and paired with a
@@ -809,6 +818,17 @@ All assertions passed.</code></pre>
     place — see <code>quality-audits/chapter-07-audit.md</code> for the
     full reasoning.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2403.08319">Knowledge Conflicts for LLMs: A Survey</a> <span>Xu and others, 2024</span><br>What models do when sources say different things.</li>
+    <li><a href="https://arxiv.org/abs/2404.13208">The Instruction Hierarchy</a> <span>Wallace and others, 2024</span><br>Who counts more: the rules or a paper?</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../chapter-06-avoiding-lost-in-the-middle/lesson.html">&larr; Chapter 6</a>

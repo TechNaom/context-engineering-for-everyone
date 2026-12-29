@@ -168,6 +168,9 @@
 
   <section id="the-recipe" class="subtopic">
     <h2>The Short-Term Memory Policy Recipe</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "A long talk on a small table", "stops": [{"art": "mail", "name": "60 messages", "col": 0, "lane": 0}, {"art": "star", "name": "Pin the important", "col": 1, "lane": 0}, {"art": "page", "name": "Shorten the old", "col": 2, "lane": 0}, {"art": "box", "name": "The last ones, whole", "col": 3, "lane": 0}, {"art": "robot", "name": "To the AI", "col": 4, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "60 messages", "say": "You have talked for a long time. It doesn't fit any more."}, {"at": 1, "card": "\"Allergic to nuts\"", "say": "First pin the sentences that must never get lost."}, {"at": 2, "card": "5 lines", "say": "Make five lines out of the old messages."}, {"at": 3, "card": "+ the last 6", "say": "The last six stay as they are."}, {"at": 4, "card": "Pins + 5 lines + 6", "say": "Now it fits, and nothing important is missing."}]}</script></figure>
+<!-- /moving pictures -->
     <p>
       A production model provider's own context-management guidance
       names exactly this two-part shape: automatically "clear[ing]
@@ -316,6 +319,9 @@ print(result)
 
   <section id="policies-compared" class="subtopic">
     <h2>Three Policies, Compared</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You remember only the last ten sentences. In the first one stood: \"I am allergic to nuts.\" What happens?", "options": ["Nothing", "You forget the most important thing"], "right": 1, "yes": "Yes. Some sentences must stay, however old they are.", "no": "Would you bake a nut cake now?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Not every request type needs the full six-step recipe. Three real
       policies cover almost every production case:
@@ -356,6 +362,9 @@ print(result)
 
   <section id="worked-math" class="subtopic">
     <h2>Worked Math: RouteLine's Naive Policy vs. the Hybrid Fix</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Which sentence do you pin?", "options": ["\"Good morning!\"", "\"Please never call before ten.\""], "right": 1, "yes": "Yes. What still counts at the end belongs on a pin.", "no": "Is that still important in an hour?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Run the actual numbers from the hook, the way a real short-term
       memory review would.
@@ -850,6 +859,17 @@ RUN 3
     <a href="interview-questions.html">Chapter 3 interview questions</a>,
     covering beginner through architect level.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2505.06120">LLMs Get Lost In Multi-Turn Conversation</a> <span>Laban and others, 2025</span><br>What happens in long talks.</li>
+    <li><a href="https://arxiv.org/abs/2310.08560">MemGPT: Towards LLMs as Operating Systems</a> <span>Packer and others, 2023</span><br>Short memory and long memory.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../chapter-02-designing-context-window-budgets/lesson.html">&larr; Chapter 2</a>

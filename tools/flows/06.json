@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-06-avoiding-lost-in-the-middle/lesson.html",
+ "after": {
+  "approaches-compared": [
+   {
+    "pick": {
+     "q": "You read a long list aloud. What do people remember best?",
+     "options": [
+      "The middle",
+      "The beginning and the end"
+     ],
+     "right": 1,
+     "yes": "Yes. With many AIs it is similar. So the important thing goes to the edge.",
+     "no": "Try it with ten words!"
+    }
+   }
+  ],
+  "the-recipe": [
+   {
+    "flow": {
+     "title": "Where does the important thing go?",
+     "stops": [
+      {
+       "art": "box",
+       "name": "6 pieces",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "Which one matters?",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "map",
+       "name": "To the front",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "The rest between",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "person",
+       "name": "The question last",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "6 pieces",
+       "say": "Six pieces should go on the table."
+      },
+      {
+       "at": 1,
+       "card": "The allergy!",
+       "say": "Which one would be bad to miss? The allergy."
+      },
+      {
+       "at": 2,
+       "card": "The allergy!",
+       "say": "So it goes to the front."
+      },
+      {
+       "at": 3,
+       "card": "+ 5 others",
+       "say": "The others come after it."
+      },
+      {
+       "at": 4,
+       "card": "+ the question",
+       "say": "And the question comes at the end. Nothing important hides in the middle."
+      }
+     ]
+    }
+   }
+  ],
+  "worked-math": [
+   {
+    "pick": {
+     "q": "The allergy is on the table, somewhere on page 7. Is that enough?",
+     "options": [
+      "Yes, it is there",
+      "No, it should stand at the front"
+     ],
+     "right": 1,
+     "yes": "Yes. To be there and to be seen are two things.",
+     "no": "Who looks at page 7?"
+    }
+   }
+  ]
+ }
+}

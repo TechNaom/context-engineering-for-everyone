@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-11-context-isolation-and-scoping/lesson.html",
+ "after": {
+  "approaches-compared": [
+   {
+    "pick": {
+     "q": "A second doctor should look at you. The first one says before: \"I am sure it is the knee.\" Is that clever?",
+     "options": [
+      "Yes, it helps",
+      "No, now they see only the knee"
+     ],
+     "right": 1,
+     "yes": "Yes. A fresh look needs an empty table.",
+     "no": "Would they still look at the hip?"
+    }
+   }
+  ],
+  "the-recipe": [
+   {
+    "flow": {
+     "title": "What the second one may see, and what not",
+     "stops": [
+      {
+       "art": "book",
+       "name": "The facts",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "cloud",
+       "name": "The first opinion",
+       "col": 0,
+       "lane": 1
+      },
+      {
+       "art": "lock",
+       "name": "The gate",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "The second look",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "Its own opinion",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Age, income, letter",
+       "say": "The second one gets all the facts."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "But not what the first one thinks.",
+       "lit": [
+        1
+       ]
+      },
+      {
+       "at": 2,
+       "card": "Age, income, letter",
+       "say": "The gate checks: nothing too much, and nothing missing."
+      },
+      {
+       "at": 3,
+       "card": "Age, income, letter",
+       "say": "Now it looks for itself."
+      },
+      {
+       "at": 4,
+       "card": "I see it differently",
+       "say": "It comes to another opinion. That is exactly why we asked."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "step6-probes": [
+   {
+    "pick": {
+     "q": "You take away the opinion, and by mistake also the address. Good?",
+     "options": [
+      "Yes, less is better",
+      "No, now something is missing"
+     ],
+     "right": 1,
+     "yes": "Yes. Test both: nothing too much, nothing too little.",
+     "no": "Can they still do their work?"
+    }
+   }
+  ]
+ }
+}

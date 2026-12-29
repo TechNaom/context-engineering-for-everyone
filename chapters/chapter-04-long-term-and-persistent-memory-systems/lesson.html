@@ -174,6 +174,9 @@
 
   <section id="the-recipe" class="subtopic">
     <h2>The Long-Term Memory Policy Recipe</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "A notebook for the next time", "stops": [{"art": "mail", "name": "What you say", "col": 0, "lane": 0}, {"art": "question", "name": "Worth keeping?", "col": 1, "lane": 0}, {"art": "book", "name": "The notebook", "col": 2, "lane": 0}, {"art": "clock", "name": "Still true?", "col": 3, "lane": 0}, {"art": "robot", "name": "The next talk", "col": 4, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "I live in Pune now", "say": "You say in a talk: I live in Pune now."}, {"at": 1, "card": "I live in Pune now", "say": "Will that be important next time? Yes."}, {"at": 2, "card": "Pune, 3 May", "say": "So one line, with the date. The old town is crossed out."}, {"at": 3, "card": "Pune, 3 May", "say": "Weeks later: is it still true? The line is still quite new."}, {"at": 4, "card": "Pune", "say": "Only this one line comes on the table, not the whole notebook."}]}</script></figure>
+<!-- /moving pictures -->
     <p>
       A production framework's own long-term memory documentation draws
       the same boundary this chapter starts from: short-term memory is
@@ -262,6 +265,9 @@
 
   <section id="approaches-compared" class="subtopic">
     <h2>Three Approaches, Compared</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "A shop knew you a year ago. You moved house. Where do they send the parcel?", "options": ["To the new house", "To the old one, if nobody changes it"], "right": 1, "yes": "Yes. Old notes need a date.", "no": "Did you tell them?"}</script></div>
+<!-- /moving pictures -->
     <p>
       As with Chapter 3's three short-term policies, most production
       request types resolve into one of three real long-term memory
@@ -379,6 +385,9 @@ def retrieve_for_turn(store: list[MemoryRecord], subject: str,
 
   <section id="worked-math" class="subtopic">
     <h2>Worked Math: HearthLine's Missing Line 4</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "In the notebook stands: \"Lives in Delhi.\" Today they say: \"I live in Pune.\" What do you do?", "options": ["Write both", "Change the old line"], "right": 1, "yes": "Yes. Otherwise there are two truths later.", "no": "And which one is right next month?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Run the actual numbers, the way a real long-term memory review
       would — first showing what "no policy" and "naive append" each
@@ -873,6 +882,18 @@ RUN 3
     <a href="interview-questions.html">Chapter 4 interview questions</a>,
     covering beginner through architect level.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2410.10813">LongMemEval: testing long memory</a> <span>Wu and others, 2024</span><br>Five things that a good memory can do.</li>
+    <li><a href="https://arxiv.org/abs/2304.03442">Generative Agents: Interactive Simulacra of Human Behavior</a> <span>Park and others, 2023</span><br>How to choose what is important.</li>
+    <li><a href="https://arxiv.org/abs/2310.08560">MemGPT: Towards LLMs as Operating Systems</a> <span>Packer and others, 2023</span><br>A notebook for a model.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../chapter-03-short-term-conversational-memory/lesson.html">&larr; Chapter 3</a>

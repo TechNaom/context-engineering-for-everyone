@@ -215,6 +215,9 @@
 
   <section id="the-recipe" class="subtopic">
     <h2>The Pipeline/Multi-Agent Context Recipe</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "From hand to hand, with a small note", "stops": [{"art": "robot", "name": "Agent 1", "col": 0, "lane": 0}, {"art": "page", "name": "A note", "col": 1, "lane": 0}, {"art": "robot", "name": "Agent 2", "col": 2, "lane": 0}, {"art": "page", "name": "A note", "col": 3, "lane": 0}, {"art": "robot", "name": "Agent 3", "col": 4, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "60 pages", "say": "The first one reads sixty pages: may this school get money?"}, {"at": 1, "card": "Yes, because of 2 things", "say": "It passes on only a small note, not the sixty pages."}, {"at": 2, "card": "Yes, because of 2 things", "say": "The second one works out how much."}, {"at": 3, "card": "Yes, 40,000", "say": "A small note again."}, {"at": 4, "card": "Yes, 40,000", "say": "The third one writes the letter. Every table stayed nearly empty."}]}</script></figure>
+<!-- /moving pictures -->
     <p>
       Six steps, run on a pipeline's own per-step hand-offs before any
       individual step's own context is assembled:
@@ -354,6 +357,9 @@ All assertions passed.</code></pre>
 
   <section id="approaches-compared" class="subtopic">
     <h2>Three Approaches, Compared</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You give a colleague a job. Do you read them all your mails of the year?", "options": ["Yes", "No, I tell them what they need"], "right": 1, "yes": "Yes. Agents too get a short note, not everything.", "no": "When do they begin to work?"}</script></div>
+<!-- /moving pictures -->
     <div style="overflow-x:auto;">
     <table>
       <thead>
@@ -390,6 +396,9 @@ All assertions passed.</code></pre>
 
   <section id="worked-math" class="subtopic">
     <h2>Worked Math: GrantPilot's Pipeline Budget</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Four agents, and each reads everything from all the others. What grows?", "options": ["The bill", "The quality"], "right": 0, "yes": "Yes. Everybody reads everything, again and again, and pays each time.", "no": "Does more reading help here?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Per Chapter 2's own recipe, each of GrantPilot's four steps has its
       own token budget: 300 for the Eligibility Agent, 350 for the Budget
@@ -891,6 +900,17 @@ All assertions passed.</code></pre>
     into the Ch. 13 capstone's own system design instead. See this
     chapter's quality audit for the full reasoning.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://www.anthropic.com/engineering/multi-agent-research-system">How we built our multi-agent research system</a> <span>Anthropic</span><br>Short notes between agents, in a real product.</li>
+    <li><a href="https://arxiv.org/abs/2503.13657">Why Do Multi-Agent LLM Systems Fail?</a> <span>Cemri and others, 2025</span><br>Where the handing over goes wrong.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../chapter-09-tool-use-context/lesson.html">&larr; Chapter 9</a>

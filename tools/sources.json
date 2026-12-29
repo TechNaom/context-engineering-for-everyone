@@ -1,0 +1,270 @@
+{
+ "links": {
+  "middle": [
+   "https://arxiv.org/abs/2307.03172",
+   "Lost in the Middle",
+   "Lost in the Middle: How Language Models Use Long Contexts",
+   "Liu and others, 2023"
+  ],
+  "ragas": [
+   "https://arxiv.org/abs/2309.15217",
+   "Automated Evaluation of Retrieval Augmented Generation",
+   "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+   "Es and others, 2023"
+  ],
+  "contextual": [
+   "https://www.anthropic.com/news/contextual-retrieval",
+   "Contextual Retrieval",
+   "Introducing Contextual Retrieval",
+   "Anthropic, 2024"
+  ],
+  "tooluse": [
+   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+   "Tool use",
+   "Tool use",
+   "Claude documentation"
+  ],
+  "autogen": [
+   "https://arxiv.org/abs/2308.08155",
+   "AutoGen",
+   "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+   "Wu and others, 2023"
+  ],
+  "checklist": [
+   "https://arxiv.org/abs/2005.04118",
+   "Behavioral Testing of NLP models with CheckList",
+   "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
+   "Ribeiro and others, 2020"
+  ],
+  "gorilla": [
+   "https://arxiv.org/abs/2305.15334",
+   "Gorilla",
+   "Gorilla: Large Language Model Connected with Massive APIs",
+   "Patil and others, 2023"
+  ],
+  "memgpt": [
+   "https://arxiv.org/abs/2310.08560",
+   "MemGPT",
+   "MemGPT: Towards LLMs as Operating Systems",
+   "Packer and others, 2023"
+  ],
+  "genagents": [
+   "https://arxiv.org/abs/2304.03442",
+   "Generative Agents",
+   "Generative Agents: Interactive Simulacra of Human Behavior",
+   "Park and others, 2023"
+  ],
+  "mast": [
+   "https://arxiv.org/abs/2503.13657",
+   "Why Do Multi-Agent",
+   "Why Do Multi-Agent LLM Systems Fail?",
+   "Cemri and others, 2025"
+  ],
+  "adr": [
+   "https://adr.github.io/",
+   "Architectural Decision Records",
+   "Architectural Decision Records",
+   "ADR organisation on GitHub"
+  ],
+  "multiresearch": [
+   "https://www.anthropic.com/engineering/multi-agent-research-system",
+   "multi-agent research system",
+   "How we built our multi-agent research system",
+   "Anthropic"
+  ],
+  "ctxeng": [
+   "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "context engineering",
+   "Effective context engineering for AI agents",
+   "Anthropic"
+  ],
+  "hierarchy": [
+   "https://arxiv.org/abs/2404.13208",
+   "Instruction Hierarchy",
+   "The Instruction Hierarchy",
+   "Wallace and others, 2024"
+  ],
+  "ruler": [
+   "https://arxiv.org/abs/2404.06654",
+   "RULER",
+   "RULER: how much context can a model really use?",
+   "Hsieh and others, 2024"
+  ],
+  "conflicts": [
+   "https://arxiv.org/abs/2403.08319",
+   "Knowledge Conflicts",
+   "Knowledge Conflicts for LLMs: A Survey",
+   "Xu and others, 2024"
+  ],
+  "distract": [
+   "https://arxiv.org/abs/2302.00093",
+   "Irrelevant Context",
+   "LLMs Can Be Easily Distracted by Irrelevant Context",
+   "Shi and others, 2023"
+  ],
+  "lingua": [
+   "https://arxiv.org/abs/2310.05736",
+   "LLMLingua",
+   "LLMLingua: shortening a prompt",
+   "Jiang and others, 2023"
+  ],
+  "syco": [
+   "https://arxiv.org/abs/2310.13548",
+   "Sycophancy",
+   "Towards Understanding Sycophancy in Language Models",
+   "Sharma and others, 2023"
+  ],
+  "longmem": [
+   "https://arxiv.org/abs/2410.10813",
+   "LongMemEval",
+   "LongMemEval: testing long memory",
+   "Wu and others, 2024"
+  ],
+  "lostconv": [
+   "https://arxiv.org/abs/2505.06120",
+   "Get Lost In Multi-Turn",
+   "LLMs Get Lost In Multi-Turn Conversation",
+   "Laban and others, 2025"
+  ]
+ },
+ "lessons": {
+  "01": [
+   [
+    "ctxeng",
+    "The basic idea of the whole course."
+   ],
+   [
+    "distract",
+    "Extra text can make the answer worse."
+   ]
+  ],
+  "02": [
+   [
+    "ruler",
+    "How much a model can really use."
+   ],
+   [
+    "ctxeng",
+    "Only what is needed comes on the table."
+   ]
+  ],
+  "03": [
+   [
+    "lostconv",
+    "What happens in long talks."
+   ],
+   [
+    "memgpt",
+    "Short memory and long memory."
+   ]
+  ],
+  "04": [
+   [
+    "longmem",
+    "Five things that a good memory can do."
+   ],
+   [
+    "genagents",
+    "How to choose what is important."
+   ],
+   [
+    "memgpt",
+    "A notebook for a model."
+   ]
+  ],
+  "05": [
+   [
+    "lingua",
+    "How far you can shorten a text."
+   ],
+   [
+    "ctxeng",
+    "What must stay when you shorten."
+   ]
+  ],
+  "06": [
+   [
+    "middle",
+    "The study that gave this effect its name."
+   ],
+   [
+    "ruler",
+    "A newer and harder test."
+   ]
+  ],
+  "07": [
+   [
+    "conflicts",
+    "What models do when sources say different things."
+   ],
+   [
+    "hierarchy",
+    "Who counts more: the rules or a paper?"
+   ]
+  ],
+  "08": [
+   [
+    "contextual",
+    "Pieces that know where they come from."
+   ],
+   [
+    "distract",
+    "Why pieces that don't fit do harm."
+   ]
+  ],
+  "09": [
+   [
+    "gorilla",
+    "Choosing from very many tools."
+   ],
+   [
+    "tooluse",
+    "How a tool should be described."
+   ]
+  ],
+  "10": [
+   [
+    "multiresearch",
+    "Short notes between agents, in a real product."
+   ],
+   [
+    "mast",
+    "Where the handing over goes wrong."
+   ]
+  ],
+  "11": [
+   [
+    "syco",
+    "Models like to agree with an opinion."
+   ],
+   [
+    "autogen",
+    "Agents with separate tasks."
+   ]
+  ],
+  "12": [
+   [
+    "ragas",
+    "Measures for what lies on the table."
+   ],
+   [
+    "checklist",
+    "One test for each ability."
+   ]
+  ],
+  "13": [
+   [
+    "ctxeng",
+    "The big picture."
+   ],
+   [
+    "adr",
+    "How to write down a decision."
+   ],
+   [
+    "longmem",
+    "How to test a long memory."
+   ]
+  ]
+ }
+}
